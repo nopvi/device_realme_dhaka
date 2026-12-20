@@ -1,16 +1,20 @@
-# Device tree for realme RMX5388 (dhaka)
+# realme Note 80 (RMX5388, dhaka) device tree
 
-- Board: ums9230_dhaka
-- SoC: Unisoc ums9230
-- Android: 16 (BP2A.250605.031.A3), vendor 13 (TP1A.220624.014)
-- Kernel: 5.15.189 (android13)
-- Layout: A/B, dynamic partitions in a 8.95 GiB super image
-- Boot headers: boot 4, vendor_boot 4, init_boot 4
+LineageOS and AOSP device configuration for the realme Note 80, based on the Unisoc UMS9230 platform.
 
-Build with `lunch lineage_dhaka-userdebug` after placing the vendor tree at
-`vendor/relme/dhaka`. Run `./extract-files.sh /path/to/fw_dump/mounted` to
-refresh proprietary blobs and `./setup-makefiles.sh` to refresh copy rules.
+- Android target: 16; vendor base: Android 13
+- Kernel: 5.15.189
+- Partition layout: A/B with dynamic partitions
+- Boot image headers: version 4
 
-Kernel modules are taken from the vendor boot ramdisk and from system_dlkm.
-Known limitation: the stock vendor_dlkm image has a damaged EROFS directory
-index, so modules from that partition could not be recovered.
+## Build
+
+Place the device, kernel, and vendor trees in the paths expected by their build files. The vendor path currently used by this tree is `vendor/relme/dhaka`. Then run `lunch lineage_dhaka-userdebug` or `lunch aosp_dhaka-userdebug` from an initialized Android source tree.
+
+To refresh blobs from a mounted firmware dump, run `./extract-files.sh /path/to/fw_dump/mounted`, then `./setup-makefiles.sh`.
+
+The stock `vendor_dlkm` image has a damaged EROFS directory index, so its modules could not be recovered.
+
+## License
+
+No repository-level license file is present. Check file headers and upstream project terms before redistribution.
