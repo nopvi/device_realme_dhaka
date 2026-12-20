@@ -8,7 +8,7 @@
 - Boot headers: boot 4, vendor_boot 4, init_boot 4
 
 Build with `lunch lineage_RE647C-userdebug` after placing the vendor tree at
-`vendor/realme/RE647C`. Run `./extract-files.sh /path/to/fw_dump/mounted` to
+`vendor/relme/dhaka`. Run `./extract-files.sh /path/to/fw_dump/mounted` to
 refresh proprietary blobs and `./setup-makefiles.sh` to refresh copy rules.
 
 Kernel modules are taken from the vendor boot ramdisk and from system_dlkm.

@@ -1,5 +1,5 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base_telephony.mk)
-$(call inherit-product, vendor/realme/RE647C/RE647C-vendor.mk)
+$(call inherit-product, vendor/relme/dhaka/RE647C-vendor.mk)
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
 
 PRODUCT_BRAND := realme
