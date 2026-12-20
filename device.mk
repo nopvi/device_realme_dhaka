@@ -1,4 +1,4 @@
-# Device configuration for RE647C
+# Device configuration for dhaka
 PRODUCT_CHARACTERISTICS := default
 PRODUCT_AAPT_CONFIG := normal large xlarge
 PRODUCT_AAPT_PREF_CONFIG := xhdpi

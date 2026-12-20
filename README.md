@@ -1,4 +1,4 @@
-# Device tree for realme RMX5388 (RE647C)
+# Device tree for realme RMX5388 (dhaka)
 
 - Board: ums9230_dhaka
 - SoC: Unisoc ums9230
@@ -7,7 +7,7 @@
 - Layout: A/B, dynamic partitions in a 8.95 GiB super image
 - Boot headers: boot 4, vendor_boot 4, init_boot 4
 
-Build with `lunch lineage_RE647C-userdebug` after placing the vendor tree at
+Build with `lunch lineage_dhaka-userdebug` after placing the vendor tree at
 `vendor/relme/dhaka`. Run `./extract-files.sh /path/to/fw_dump/mounted` to
 refresh proprietary blobs and `./setup-makefiles.sh` to refresh copy rules.
 

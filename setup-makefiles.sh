@@ -3,7 +3,7 @@
 
 set -euo pipefail
 
-DEVICE=RE647C
+DEVICE=dhaka
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 ROOT_DIR="$SCRIPT_DIR/../../.."
 VENDOR_DIR="$ROOT_DIR/vendor/relme/dhaka"
