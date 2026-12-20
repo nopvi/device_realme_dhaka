@@ -1,0 +1,2 @@
+board=ums9230_dhaka
+platform=ums9230

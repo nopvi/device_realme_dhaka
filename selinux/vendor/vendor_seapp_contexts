@@ -1,0 +1,7 @@
+user=system seinfo=platform name=com.spreadst.validator domain=sprd_validator_app type=system_app_data_file levelFrom=user
+user=system seinfo=platform name=com.yha.factory domain=sprd_validationtools_app type=system_app_data_file levelFrom=user
+user=system seinfo=platform name=com.yha.runtime domain=sprd_validationtools_app type=system_app_data_file levelFrom=user
+user=system seinfo=platform name=com.bd5.botovision domain=sprd_validationtools_app type=system_app_data_file levelFrom=user
+user=system seinfo=platform name=com.yha.engineersecret domain=sprd_validationtools_app type=system_app_data_file levelFrom=user
+user=system seinfo=platform name=com.oppo.engineermode domain=sprd_validationtools_app type=system_app_data_file levelFrom=user
+user=system seinfo=platform name=com.oppo.engineermode.camera domain=sprd_validationtools_app type=system_app_data_file levelFrom=user

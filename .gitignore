@@ -1,0 +1,8 @@
+/fw_dump/
+*.img
+!prebuilts/dtbo.img
+__pycache__/
+*.pyc
+AGENTS.md
+CLAUDE.md
+opencode.json
