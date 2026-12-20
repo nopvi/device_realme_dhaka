@@ -10,3 +10,7 @@
 Build with `lunch lineage_RE647C-userdebug` after placing the vendor tree at
 `vendor/realme/RE647C`. Run `./extract-files.sh /path/to/fw_dump/mounted` to
 refresh proprietary blobs and `./setup-makefiles.sh` to refresh copy rules.
+
+Known limitation: the stock vendor_dlkm image has a damaged EROFS directory
+index. Only its build metadata could be recovered; kernel modules from that
+partition are not included.
