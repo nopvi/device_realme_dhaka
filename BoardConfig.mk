@@ -27,6 +27,16 @@ BOARD_KERNEL_PAGESIZE := 4096
 BOARD_KERNEL_CMDLINE := console=ttyS1,115200n8 bootconfig bootconfig
 BOARD_KERNEL_SECURITY_PATCH := 2026-08-01
 
+# Early modules live in the vendor boot ramdisk; GKI modules live in system_dlkm.
+RAMDISK_MODULES_PATH := $(LOCAL_PATH)/prebuilts/modules/vendor_boot
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(wildcard $(RAMDISK_MODULES_PATH)/*.ko)
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(RAMDISK_MODULES_PATH)/modules.load))
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell cat $(RAMDISK_MODULES_PATH)/modules.load.recovery))
+
+SYSTEM_DLKM_MODULES_PATH := $(LOCAL_PATH)/prebuilts/modules/system_dlkm
+BOARD_SYSTEM_KERNEL_MODULES := $(patsubst %,$(SYSTEM_DLKM_MODULES_PATH)/%,$(shell cat $(SYSTEM_DLKM_MODULES_PATH)/modules.load))
+BOARD_SYSTEM_KERNEL_MODULES_LOAD := $(strip $(shell cat $(SYSTEM_DLKM_MODULES_PATH)/modules.load))
+
 BOARD_BOOT_HEADER_VERSION := 4
 BOARD_INIT_BOOT_HEADER_VERSION := 4
 BOARD_VENDOR_BOOTIMAGE_HEADER_VERSION := 4
