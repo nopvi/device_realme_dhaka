@@ -1,17 +1,11 @@
 # Device configuration for RE647C
-$(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
-$(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
-
 PRODUCT_CHARACTERISTICS := default
 PRODUCT_AAPT_CONFIG := normal large xlarge
-PRODUCT_AAPT_PREF_CONFIG := xxhdpi
+PRODUCT_AAPT_PREF_CONFIG := xhdpi
+TARGET_SCREEN_DENSITY := 320
+PRODUCT_PRODUCT_PROPERTIES += ro.product.first_api_level=35
 
 DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
-
-PRODUCT_PROPERTY_OVERRIDES += \
-    ro.product.board=ums9230_dhaka \
-    ro.board.platform=ums9230 \
-    ro.boot.hardware=ums9230_dhaka
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/manifest.xml:vendor/etc/vintf/manifest.xml \

@@ -1,5 +1,0 @@
-ro.product.board=ums9230_dhaka
-ro.board.platform=ums9230
-ro.boot.hardware=ums9230_dhaka
-ro.product.first_api_level=35
-ro.vendor.build.fingerprint=realme/RMX5388/RE647C:16/BP2A.250605.031.A3/V.R4T2.1785124159:user/release-keys

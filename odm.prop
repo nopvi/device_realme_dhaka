@@ -1,2 +1,5 @@
 ro.product.board=ums9230_dhaka
 ro.product.odm.device=ums9230_dhaka
+ro.odm.build.fingerprint=realme/RMX5388/RE647C:13/TP1A.220624.014/T.R4T2.1785124159:user/release-keys
+ro.odm.build.description=ums9230_dhaka_Natv-user 13 TP1A.220624.014 4 release-keys
+ro.sf.lcd_density=320

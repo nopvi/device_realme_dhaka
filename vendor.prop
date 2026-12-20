@@ -1,3 +1,5 @@
-ro.vendor.build.fingerprint=realme/RMX5388/RE647C:16/BP2A.250605.031.A3/V.R4T2.1785124159:user/release-keys
+ro.vendor.build.fingerprint=realme/RMX5388/RE647C:13/TP1A.220624.014/T.R4T2.1785124159:user/release-keys
 ro.vendor.build.id=TP1A.220624.014
 ro.vendor.build.version.release=13
+ro.board.platform=ums9230
+ro.product.first_api_level=33
