@@ -9,7 +9,7 @@ LineageOS and AOSP device configuration for the realme Note 80, based on the Uni
 
 ## Build
 
-Place the device, kernel, and vendor trees in the paths expected by their build files. The vendor path currently used by this tree is `vendor/relme/dhaka`. Then run `lunch lineage_dhaka-userdebug` or `lunch aosp_dhaka-userdebug` from an initialized Android source tree.
+Place the device, kernel, and vendor trees in the paths expected by their build files. The vendor path currently used by this tree is `vendor/realme/dhaka`. Then run `lunch lineage_dhaka-userdebug` or `lunch aosp_dhaka-userdebug` from an initialized Android source tree.
 
 To refresh blobs from a mounted firmware dump, run `./extract-files.sh /path/to/fw_dump/mounted`, then `./setup-makefiles.sh`.
 

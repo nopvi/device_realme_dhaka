@@ -6,7 +6,7 @@ set -euo pipefail
 DEVICE=dhaka
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 ROOT_DIR="$SCRIPT_DIR/../../.."
-VENDOR_DIR="$ROOT_DIR/vendor/relme/dhaka"
+VENDOR_DIR="$ROOT_DIR/vendor/realme/dhaka"
 OUT="$VENDOR_DIR/proprietary-files.mk"
 LIST="$VENDOR_DIR/proprietary-files.txt"
 
